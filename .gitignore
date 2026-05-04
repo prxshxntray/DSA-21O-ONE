@@ -1,0 +1,31 @@
+# Python virtualenv
+venv-dsa2101/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Folders of slides (ignore large PDFs/presentations), but keep specific images used in the notebook
+src/DataCamp Slides/*
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/
+src/DataCamp Slides/datacamp_visualization_markdown_v2/*
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/
+src/DataCamp Slides/datacamp_visualization_markdown_v2/images/*
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/selecting_a_style_for_printing_python_p003.jpg
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/using_the_matplotlib_pyplot_interface_python_p003.jpg
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/selecting_a_style_for_printing_python_p017.jpg
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/selecting_a_style_for_printing_python_p027.jpg
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/hue_and_scatter_plots_python_p008.jpg
+!src/DataCamp Slides/datacamp_visualization_markdown_v2/images/creating_subplots_with_col_and_row_python_p002.jpg
+
+# Optional: ignore user export figures unless you want to include them
+# figs/
+
+# Data: include by default, but if you'd like to ignore raw data, uncomment
+# data/
